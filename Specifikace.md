@@ -4,7 +4,7 @@
 Vytvoření online editoru pro tvorbu a spravování projektové dokumentace s využitím jednoduchého značkovacího jazyka Markdown. Tento jazyk bude rozšířen o další symboly (pro anotace, komentáře, include, images). Dále bude editor umožňovat snadnější spravování tabulek (plovoucí okno), export dokumentu do HTML a PDF, vklánádní snippetů, verzování dokumentu.
 
 ###1.2 Typografické konvence
-Priorita požadavků je uvedena níže (viz 3. Funkce systému).
+Psáno v jazyce Markdown. Priorita požadavků je uvedena níže (viz 3. Funkce systému).
 
 ###1.3 Cílové publikum, návod ke čtení
 Zadavatel, manažer, ...
@@ -19,10 +19,15 @@ Cílem je co nejvíce zjednodušit a zpřehlednit tvorbu projektových dokument�
 
 
 ###2.1 Kontext systému
-Editor využívající námi rozšířený značkovací jazyk Markdown.
+Editor bude sestaven z částí již existujícího editoru s našimi vylepšeními pro snadnější a přehlednější vytváření projektových dokumentů.
 
 ###2.2 Funkce produktu
-
+Vytváření a generování projektových dokumentací. Funkce produktu: 
+* anotace - rozdělení dokumentu do bloků, možnost výběru bloků při exportu
+* komentáře - možnost komentovat části dokumentu
+* tabulky - snadná správa tabulek
+* obrázky - vkládání
+* export - HTML, PDF
 
 ###2.3 Třídy uživatelů
 
@@ -40,3 +45,20 @@ Editor využívající námi rozšířený značkovací jazyk Markdown.
 
 
 ##3. Funkce systému
+
+
+##4. Požadavky na vnější rozhraní
+
+
+###4.1 Uživatelská rozhraní
+
+
+###4.2 Hardwarová rozhraní
+
+
+###4.3 Softwarová rozhraní
+
+
+###4.4 Komunikační rozhraní
+
+
