@@ -1,7 +1,7 @@
 ##1. Úvod
 
 ###1.1 Předmět specifikace
-Vytvoření online editoru pro tvorbu a spravování projektové dokumentace s využitím jednoduchého značkovacího jazyka Markdown. Tento jazyk bude rozšířen o další symboly (pro anotace, komentáře, include, images). Dále bude editor umožňovat snadnější spravování tabulek (plovoucí okno), export dokumentu do HTML a PDF, vklánádní snippetů, verzování dokumentu.
+Vytvoření online editoru pro tvorbu a spravování projektové dokumentace s využitím jednoduchého značkovacího jazyka Markdown. Tento jazyk bude rozšířen o další symboly (pro anotace, komentáře, include, images). Dále bude editor umožňovat snadnější spravování tabulek (plovoucí okno), export dokumentu do HTML a PDF, vklándání snippetů, verzování dokumentu.
 
 ###1.2 Typografické konvence
 Psáno v jazyce Markdown. Priorita požadavků je uvedena níže (viz 3. Funkce systému).
