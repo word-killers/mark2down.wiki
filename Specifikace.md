@@ -1,28 +1,27 @@
 ##1. Úvod
 
 ###1.1 Předmět specifikace
-Vytvoření online editoru pro tvorbu, spravování a verzování projektové dokumentace s využitím jednoduchého značkovacího jazyka Markdown. Tento jazyk bude rozšířen o další symboly (pro anotace, komentáře, include, images).
+Vytvoření online editoru _mark2down_ pro tvorbu, spravování a verzování projektové dokumentace s využitím jednoduchého značkovacího jazyka _Markdown_. Tento jazyk bude rozšířen o další symboly (pro anotace, komentáře, include, images).
 
 ###1.2 Typografické konvence
-případný kus kódu vysázen stejnopisem
+Veškeré názvy editorů apod. jsou psány _italikou_.
 
-###1.3 Cílové publikum, návod ke čtení
+###1.3 Cílové publikum
 Zadavatel, malé týmy vývojářů (cca do 10 členů), manažeři.
 
 ###1.4 Rozsah projektu
-Cílem je co nejvíce zjednodušit a zpřehlednit tvorbu a verzování projektových dokumentů. Snažší verzování a editace dokumentů (oddělený styl a obsah - nedochází k "rozbíjení" stylu např. každý nadpis jiný) než u rozšířených editorů jako např. MS Word, OpenOffice. Možnost integrace do jednoho git repozitáře spolu s dokumentovaným projektem.
+Cílem je co nejvíce zjednodušit a zpřehlednit tvorbu a verzování projektových dokumentů. Snažší verzování a editace dokumentů (oddělený styl a obsah - nedochází k "rozbíjení" stylu např. každý nadpis jiný) než u rozšířených editorů jako např. _MS Word, OpenOffice_. Možnost integrace do jednoho git repozitáře spolu s dokumentovaným projektem.
 
 ###1.5 Odkazy
 
 
 ##2. Obecný popis
 
-
 ###2.1 Kontext systému
-Editor bude sestaven z částí již existujícího editoru (primárně Markdown Plus, popř. PageDown) s našimi vylepšeními pro snadnější a přehlednější vytváření projektových dokumentů.
+Editor bude sestaven z částí již existujícího editoru (primárně _Markdown Plus_, popř. _PageDown_) s našimi vylepšeními pro snadnější a přehlednější vytváření projektových dokumentů.
 
 ###2.2 Funkce produktu
-Vytváření a generování projektových dokumentací. Funkce produktu: 
+Vytváření a generování projektových dokumentací. **Konkrétní funkce produktu:**
 * anotace - rozdělení dokumentu do bloků, možnost výběru bloků při exportu
 * komentáře - možnost komentovat části dokumentu
 * tabulky - snadná správa tabulek (plovoucí okno)
@@ -30,13 +29,13 @@ Vytváření a generování projektových dokumentací. Funkce produktu:
 * grafy
 * šablony dokumentů
 * export - HTML, PDF
-* Share link - odkaz na dokument jen pro čtení
+* share link - odkaz na dokument jen pro čtení
 
 ###2.3 Třídy uživatelů
 * malé týmy vývojářů (cca do 10 členů)
 * manažeři
 
-_Potřeba dobrého verzování dokumentů, spoluvytváření dokumentů, lehká editace_
+Potřeba dobrého verzování dokumentů, spoluvytváření dokumentů, snadná editace.
 
 ###2.4 Provozní prostředí
 
@@ -45,16 +44,18 @@ _Potřeba dobrého verzování dokumentů, spoluvytváření dokumentů, lehká 
 
 
 ###2.6 Uživatelská dokumentace
-Uživatelská dokumentace dostupná online z editoru (základy syntaxe markdownu), složitější věci jen odkazem na jejich dokumentaci (použití mermaid, ...).
-
-###2.7 Předpoklady a závislosti
-
+Uživatelská dokumentace bude dostupná online z editoru (základy syntaxe _Markdownu_), složitější věci jen odkazem na jejich dokumentaci (použití _Mermaid_, ...).
 
 ##3. Funkce systému
 
 
-##4. Požadavky na vnější rozhraní
+###3.1 
 
+
+###3.2 
+
+
+##4. Požadavky na vnější rozhraní
 
 ###4.1 Uživatelská rozhraní
 
@@ -66,3 +67,14 @@ Uživatelská dokumentace dostupná online z editoru (základy syntaxe markdownu
 
 
 ###4.4 Komunikační rozhraní
+
+
+##5. Další parametrické (mimofunkční) požadavky
+
+###5.1 Výkonnostní požadavky
+
+
+###5.2 Bezpečnostní požadavky
+
+
+###5.3 Kvalitativní parametry
