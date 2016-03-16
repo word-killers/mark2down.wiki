@@ -27,7 +27,7 @@ Vytváření a generování projektových dokumentací. **Konkrétní funkce pro
 * tabulky - snadná správa tabulek pomocí plovoucího okna (uživatel nemusí tabulku vytvářet _Markdown_ značkami)
 * obrázky, grafy - vkládání
 * šablony dokumentů
-* export - HTML, PDF
+* export - _HTML, PDF_
 * share link - odkaz na dokument jen pro čtení
 
 ###2.3 Třídy uživatelů
@@ -46,15 +46,15 @@ Program poběží na serveru a přístup k aplikaci bude za pomoci webového pro
 Uživatelská dokumentace bude dostupná online z editoru (základy syntaxe _Markdownu_), složitější věci jen odkazem na jejich dokumentaci (použití _Mermaid_, ...).
 
 ##3. Funkce systému
-Stupnice použitých priorit:
-* vysoká
-* střední
-* nízká
+**Stupnice použitých priorit:**
+* vysoká: nezbytně nutné - nejdůležitější funkce a požadavky
+* střední: řeší se hned po funkcích s vysokou prioritou
+* nízká: tyto problémy se boudou řešit až jako poslední (kdyby nám zbyl čas)
 
 ###3.1 Živý náhled
 
 ####3.1.1 Popis a priorita
-V editoru k dispozici živý náhled. Na levé straně obrazovky bude editovatelný text v Markdownu a na pravé straně bude živý náhled odpovídající šířce papíru formátu zhruba A4(Nemusí odpovídat na 100%). Priorita této funkce je vysoká.
+V editoru k dispozici živý náhled. Na levé straně obrazovky bude editovatelný text v _Markdownu_ a na pravé straně bude živý náhled odpovídající šířce papíru formátu zhruba A4 (nemusí odpovídat na 100%). Priorita této funkce je vysoká.
 
 ####3.1.2 Události a odpovědi
 Náhled bude posuvný společně s editovaným textem. Náhled se aktualizuje jakmile uživatel přestane psát na dobu delší než je 1 sekunda.
@@ -67,31 +67,34 @@ Náhled bude možné skrýt a pro zařízení s malým rolišením bude náhled 
 Dokument bude možné exportovat do _HTML_ nebo do _PDF_. Funkce má vysokou prioritu.
 
 ####3.2.2 Funkční požadavky
-Při exportu bude možné vybrat jaké části dokumentu se budou tisknout. Toho dosáhneme za pomoci anotací.
+Při exportu bude možné vybrat jaké části dokumentu se budou tisknout. Toho dosáhneme za pomoci anotací - bude vytvořena nová značka **@[**.........**]**. Též vysoká priorita.
 
 ###3.3 Přihlášení a možnost verzování
 ####3.3.1 Popis a priorita
 Do systému bude možno se přihlásit účtem z _GitHubu_. Po přihlášení bude možné dokument verzovat. Funkce má vysokou prioritu.
 
 ####3.3.2 Funkční požadavky
-* Přihlášení bude probíhat přes _OAuth_
-* Po přihlášení bude možné vidět obsah repozitáře (střední priorita).
-* Stejná přístupová práva k souborům jako na _GitHubu_ (Nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci.
+* přihlášení bude probíhat přes _OAuth_
+* po přihlášení bude možné vidět obsah repozitáře (střední priorita)
+* stejná přístupová práva k souborům jako na _GitHubu_ (nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci
 
-###3.4 Vytváření a editace tabulek
-Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kterém bude grafická tabulka se zadanými hodnotami a po potvrzení se vygeneruje _MarkDown_ kód odpovídající vytvořené tabulce. Funkce má nízkou prioritu.
-
-###3.5 Vkládání grafů
+###3.4 Vkládání grafů
 Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu. Priorita této funkce je vysoká.
 
-###3.6 Sdílení dokumentu pomocí odkazu
-Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření odkazu bude moci uživatel vidět dokument bez nutnosti přihlášení, ale nebude možné ho editovat.
+###3.5 Vytváření a editace tabulek
+Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kterém bude grafická tabulka se zadanými hodnotami a po potvrzení se vygeneruje _Markdown_ kód odpovídající vytvořené tabulce. Funkce má nízkou prioritu.
+
+###3.6 Šablony
+Uživatel si může vytvářet šablony
+
+###3.7. Komentáře
+Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě zpětné lomítka **//**. Vysoká priorita.
 
 
 ##4. Požadavky na vnější rozhraní
 
 ###4.1 Uživatelská rozhraní
-
+![](https://github.com/word-killers/notes/blob/master/Schr%C3%A1nka02.jpg)
 
 ###4.2 Hardwarová rozhraní
 
@@ -111,5 +114,5 @@ Uživatelsky přijatelná odezva při schopnosti jednoho serveru obsluhovat víc
 Autentifikace uživatelů pomocí OAuth - GitHub. Bude možné přidělovat oprávnění k prohlížení/zápisu uživatelů do repozitáře.
 
 ###5.3 Kvalitativní parametry
-* pokrytí testy >= 60%
-* integrační testy (circle-ci, travis-ci)
+* pokrytí testy alespoň 80% kódu
+* integrační testy (_circle-ci_ nebo _travis-ci_)
