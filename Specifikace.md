@@ -80,7 +80,7 @@ Do systému bude možno se přihlásit účtem z _GitHubu_. Po přihlášení bu
 ####3.3.2 Funkční požadavky
 * přihlášení bude probíhat přes _OAuth_
 * po přihlášení bude možné vidět obsah repozitáře (střední priorita)
-* stejná přístupová práva k souborům jako na _GitHubu_ (nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci
+* stejná přístupová práva k souborům jako na _GitHubu_ (nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci).
 
 ###3.4 Vkládání grafů
 Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu. Priorita této funkce je vysoká.
@@ -95,7 +95,7 @@ Uživatel si může vytvářet šablony a ty následně vyplňovat. Funkce se st
 Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě zpětné lomítka **//**. Vysoká priorita.
 
 ###3.8 Sdílení dokumentu pomocí odkazu
-Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření odkazu bude moci uživatel vidět dokument bez nutnosti přihlášení, ale nebude možné ho editovat. Střední priorita.
+Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření odkazu bude moci uživatel vidět dokument bez nutnosti přihlášení, ale nebude možné jej editovat. Střední priorita.
 
 ##4. Požadavky na vnější rozhraní
 
