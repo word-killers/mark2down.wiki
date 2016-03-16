@@ -23,7 +23,9 @@ Vytvoření online editoru _mark2down_ pro tvorbu, spravování a verzování pr
 Editor bude sestaven z částí již existujícího editoru (primárně _Markdown Plus_, popř. _PageDown_) s našimi vylepšeními pro snadnější a přehlednější vytváření projektových dokumentů.
 
 ###2.2 Funkce produktu
-Vytváření a generování projektových dokumentací. **Konkrétní funkce produktu:**
+Vytváření a generování projektových dokumentací. 
+
+**Konkrétní funkce produktu:**
 * anotace - rozdělení dokumentu do bloků, možnost výběru bloků při exportu
 * komentáře - možnost komentovat části dokumentu
 * tabulky - snadná správa tabulek pomocí plovoucího okna (uživatel nemusí tabulku vytvářet _Markdown_ značkami)
