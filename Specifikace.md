@@ -14,7 +14,8 @@ Vytvoření online editoru _mark2down_ pro tvorbu, spravování a verzování pr
 
 ###1.5 Odkazy
 * syntaxe _Markdown_: https://daringfireball.net/projects/markdown/syntax
-* web.py: http://webpy.org
+* _web.py_: http://webpy.org
+* _Mermaid_: http://knsv.github.io/mermaid/
 
 ##2. Obecný popis
 
@@ -100,10 +101,10 @@ Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření
 ![](https://github.com/word-killers/notes/blob/master/Schr%C3%A1nka02.jpg)
 
 ###4.2 Hardwarová rozhraní
-
+Systém poběží na serveru na _Linuxu_ (_Lighttpd_ nebo _Apache_).
 
 ###4.3 Softwarová rozhraní
-
+Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v _Pythonu_).
 
 ###4.4 Komunikační rozhraní
 
