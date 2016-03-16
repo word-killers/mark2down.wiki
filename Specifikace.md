@@ -84,6 +84,9 @@ Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kte
 ###3.5 Vkládání grafů
 Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu. Priorita této funkce je vysoká.
 
+###3.6 Sdílení dokumentu pomocí odkazu
+Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření odkazu bude moci uživatel vidět dokument bez nutnosti přihlášení, ale nebude možné ho editovat.
+
 
 ##4. Požadavky na vnější rozhraní
 
