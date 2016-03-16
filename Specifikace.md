@@ -85,7 +85,7 @@ Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu. Prior
 Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kterém bude grafická tabulka se zadanými hodnotami a po potvrzení se vygeneruje _Markdown_ kód odpovídající vytvořené tabulce. Funkce má nízkou prioritu.
 
 ###3.6 Šablony
-Uživatel si může vytvářet šablony
+Uživatel si může vytvářet šablony a ty následně vyplňovat. Funkce se střední prioritou.
 
 ###3.7. Komentáře
 Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě zpětné lomítka **//**. Vysoká priorita.
@@ -113,8 +113,8 @@ Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření
 Uživatelsky přijatelná odezva při schopnosti jednoho serveru obsluhovat více uživatelů.
 
 ###5.2 Bezpečnostní požadavky
-Autentifikace uživatelů pomocí OAuth - GitHub. Bude možné přidělovat oprávnění k prohlížení/zápisu uživatelů do repozitáře.
+Autentizace uživatelů pomocí OAuth - GitHub. Bude možné přidělovat oprávnění k prohlížení/zápisu uživatelů do repozitáře.
 
 ###5.3 Kvalitativní parametry
-* pokrytí testy alespoň 80% kódu
+* pokrytí testy alespoň 60% kódu
 * integrační testy (_circle-ci_ nebo _travis-ci_)
