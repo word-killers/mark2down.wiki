@@ -80,5 +80,5 @@ Uživatelsky přijatelná odezva při schopnosti jednoho serveru obsluhovat víc
 Autentifikace uživatelů pomocí OAuth - GitHub. Bude možné přidělovat oprávnění k prohlížení/zápisu uživatelů do repozitáře.
 
 ###5.3 Kvalitativní parametry
-* pokrytí testy >= 80%
+* pokrytí testy >= 60%
 * integrační testy (circle-ci, travis-ci)
