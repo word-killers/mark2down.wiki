@@ -42,7 +42,7 @@ Potřeba dobrého verzování dokumentů, spoluvytváření dokumentů, snadná 
 Program poběží na serveru a přístup k aplikaci bude za pomoci webového prostředí.
 
 ###2.5 Omezení návrhu a implementace
-
+Použití _JavaScriptu_ ve frontendu - na straně uživatele jde v prohlížeči dělat skripty jenom v _JavaScriptu_.
 
 ###2.6 Uživatelská dokumentace
 Uživatelská dokumentace bude dostupná online z editoru (základy syntaxe _Markdownu_), složitější věci jen odkazem na jejich dokumentaci (použití _Mermaid_, ...).
@@ -107,7 +107,7 @@ Systém poběží na serveru na _Linuxu_ (_Lighttpd_ nebo _Apache_).
 Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v _Pythonu_).
 
 ###4.4 Komunikační rozhraní
-
+Komunikace bude probíhat přes prohlížeč. Podporované prohlížeče: _ Firefox, Chrome, Opera_. Nutnost podpory _JavaScriptu_ v prohlížeči. Pro komunikaci postačí HTTP 1.x protokol.
 
 ##5. Další parametrické (mimofunkční) požadavky
 
@@ -115,7 +115,7 @@ Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v
 Uživatelsky přijatelná odezva při schopnosti jednoho serveru obsluhovat více uživatelů.
 
 ###5.2 Bezpečnostní požadavky
-Autentizace uživatelů pomocí OAuth - GitHub. Bude možné přidělovat oprávnění k prohlížení/zápisu uživatelů do repozitáře.
+Autentizace uživatelů pomocí _OAuth - GitHub_. Bude možné přidělovat oprávnění k prohlížení/zápisu uživatelů do repozitáře.
 
 ###5.3 Kvalitativní parametry
 * pokrytí testy alespoň 60% kódu
