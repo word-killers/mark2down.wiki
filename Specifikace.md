@@ -90,6 +90,8 @@ Uživatel si může vytvářet šablony
 ###3.7. Komentáře
 Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě zpětné lomítka **//**. Vysoká priorita.
 
+###3.8 Sdílení dokumentu pomocí odkazu
+Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření odkazu bude moci uživatel vidět dokument bez nutnosti přihlášení, ale nebude možné ho editovat. Střední priorita.
 
 ##4. Požadavky na vnější rozhraní
 
