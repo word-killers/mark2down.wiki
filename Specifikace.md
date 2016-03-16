@@ -10,7 +10,7 @@ Veškeré názvy editorů apod. jsou psány _italikou_.
 Zadavatel, malé týmy vývojářů (cca do 10 členů), manažeři.
 
 ###1.4 Rozsah projektu
-Vytvoření online editoru _mark2down_ pro tvorbu, spravování a verzování projektové dokumentace s využitím jednoduchého značkovacího jazyka _Markdown_. Tento jazyk bude rozšířen o další symboly (pro anotace, komentáře, include, images). Bude možná integrace dokumentu do jednoho git repozitáře.
+Vytvoření online editoru _mark2down_ pro tvorbu, spravování a verzování projektové dokumentace s využitím jednoduchého značkovacího jazyka _Markdown_. Tento jazyk bude rozšířen o další symboly (pro anotace, komentáře). Bude možná integrace dokumentu do jednoho git repozitáře.
 
 ###1.5 Odkazy
 * syntaxe _Markdown_: https://daringfireball.net/projects/markdown/syntax
@@ -42,7 +42,7 @@ Potřeba dobrého verzování dokumentů, spoluvytváření dokumentů, snadná 
 Program poběží na serveru a přístup k aplikaci bude za pomoci webového prostředí.
 
 ###2.5 Omezení návrhu a implementace
-Použití _JavaScriptu_ ve frontendu - na straně uživatele jde v prohlížeči dělat skripty jenom v _JavaScriptu_.
+Použití _JavaScriptu_ ve frontendu - na straně uživatele jde v prohlížeči dělat skripty jen v _JavaScriptu_.
 
 ###2.6 Uživatelská dokumentace
 Uživatelská dokumentace bude dostupná online z editoru (základy syntaxe _Markdownu_), složitější věci jen odkazem na jejich dokumentaci (použití _Mermaid_, ...).
@@ -62,7 +62,7 @@ V editoru k dispozici živý náhled. Na levé straně obrazovky bude editovatel
 Náhled bude posuvný společně s editovaným textem. Náhled se aktualizuje jakmile uživatel přestane psát na dobu delší než je 1 sekunda.
 
 ####3.1.3 Funkční požadavky
-Náhled bude možné skrýt a pro zařízení s malým rolišením bude náhled skrytý defaultně. Pro jeho zobrazení bude uživatel muset zmáčnout tlačítko pro zobrazení náhledu.
+Náhled bude možné skrýt a pro zařízení s malým rozlišením bude náhled skrytý defaultně. Pro jeho zobrazení bude uživatel muset zmáčknout tlačítko pro zobrazení náhledu.
 
 ###3.2 Export výsledného dokumentu
 ####3.2.1 Popis a priorita
