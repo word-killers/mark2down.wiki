@@ -58,7 +58,7 @@ Uživatelská dokumentace bude dostupná online z editoru (základy syntaxe _Mar
 ###3.1 Živý náhled
 
 ####3.1.1 Popis a priorita
-V editoru k dispozici živý náhled. Na levé straně obrazovky bude editovatelný text v _Markdownu_ a na pravé straně bude živý náhled odpovídající šířce papíru formátu zhruba A4 (nemusí odpovídat na 100%). Priorita této funkce je vysoká.
+V editoru bude k dispozici živý náhled. Na levé straně obrazovky bude editovatelný text v _Markdownu_ a na pravé straně bude živý náhled odpovídající šířce papíru formátu zhruba A4 (nemusí odpovídat na 100%). Priorita této funkce je vysoká.
 
 ####3.1.2 Události a odpovědi
 Náhled bude posuvný společně s editovaným textem. Náhled se aktualizuje jakmile uživatel přestane psát na dobu delší než je 1 sekunda.
