@@ -24,7 +24,6 @@ Editor bude sestaven z částí již existujícího editoru (primárně _Markdow
 
 ###2.2 Funkce produktu
 Vytváření a generování projektových dokumentací. 
-
 **Konkrétní funkce produktu:**
 * anotace - rozdělení dokumentu do bloků, možnost výběru bloků při exportu
 * komentáře - možnost komentovat části dokumentu
