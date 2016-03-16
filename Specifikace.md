@@ -13,7 +13,8 @@ Zadavatel, malé týmy vývojářů (cca do 10 členů), manažeři.
 Vytvoření online editoru _mark2down_ pro tvorbu, spravování a verzování projektové dokumentace s využitím jednoduchého značkovacího jazyka _Markdown_. Tento jazyk bude rozšířen o další symboly (pro anotace, komentáře, include, images). Bude možná integrace dokumentu do jednoho git repozitáře.
 
 ###1.5 Odkazy
-
+* syntaxe _Markdown_: https://daringfireball.net/projects/markdown/syntax
+* web.py: http://webpy.org
 
 ##2. Obecný popis
 
