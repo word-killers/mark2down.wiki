@@ -37,7 +37,7 @@ Vytváření a generování projektových dokumentací. **Konkrétní funkce pro
 Potřeba dobrého verzování dokumentů, spoluvytváření dokumentů, snadná editace.
 
 ###2.4 Provozní prostředí
-
+Program poběží na serveru a přístup k aplikaci bude za pomoci webového prostředí.
 
 ###2.5 Omezení návrhu a implementace
 
@@ -51,10 +51,38 @@ Stupnice použitých priorit:
 * střední
 * nízká
 
-###3.1 
+###3.1 Živý náhled
 
+####3.1.1 Popis a priorita
+V editoru k dispozici živý náhled. Na levé straně obrazovky bude editovatelný text v Markdownu a na pravé straně bude živý náhled odpovídající šířce papíru formátu zhruba A4(Nemusí odpovídat na 100%). Priorita této funkce je vysoká.
 
-###3.2 
+####3.1.2 Události a odpovědi
+Náhled bude posuvný společně s editovaným textem. Náhled se aktualizuje jakmile uživatel přestane psát na dobu delší než je 1 sekunda.
+
+####3.1.3 Funkční požadavky
+Náhled bude možné skrýt a pro zařízení s malým rolišením bude náhled skrytý defaultně. Pro jeho zobrazení bude uživatel muset zmáčnout tlačítko pro zobrazení náhledu.
+
+###3.2 Export výsledného dokumentu
+####3.2.1 Popis a priorita
+Dokument bude možné exportovat do _HTML_ nebo do _PDF_. Funkce má vysokou prioritu.
+
+####3.2.2 Funkční požadavky
+Při exportu bude možné vybrat jaké části dokumentu se budou tisknout. Toho dosáhneme za pomoci anotací.
+
+###3.3 Přihlášení a možnost verzování
+####3.3.1 Popis a priorita
+Do systému bude možno se přihlásit účtem z _GitHubu_. Po přihlášení bude možné dokument verzovat. Funkce má vysokou prioritu.
+
+####3.3.2 Funkční požadavky
+* Přihlášení bude probíhat přes _OAuth_
+* Po přihlášení bude možné vidět obsah repozitáře (střední priorita).
+* Stejná přístupová práva k souborům jako na _GitHubu_ (Nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci.
+
+###3.4 Vytváření a editace tabulek
+Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kterém bude grafická tabulka se zadanými hodnotami a po potvrzení se vygeneruje _MarkDown_ kód odpovídající vytvořené tabulce. Funkce má nízkou prioritu.
+
+###3.5 Vkládání grafů
+Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu. Priorita této funkce je vysoká.
 
 
 ##4. Požadavky na vnější rozhraní
