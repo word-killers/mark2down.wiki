@@ -122,3 +122,8 @@ Autentizace uživatelů pomocí _OAuth - GitHub_. Bude možné přidělovat opr�
 ###5.3 Kvalitativní parametry
 * pokrytí testy alespoň 60% kódu
 * integrační testy (_circle-ci_ nebo _travis-ci_)
+
+##6. Ostatní požadavky
+
+###6.1 Automatická instalace závislostí
+Vytvoření instalačního balíčku, kdy po jeho spuštění se naistaluje nejenom náš program, ale i veškeré potřebné závislosti.
