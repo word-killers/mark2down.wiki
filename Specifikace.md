@@ -1,7 +1,7 @@
 ##1. Úvod
 
 ###1.1 Předmět specifikace
-Cílem je co nejvíce zjednodušit a zpřehlednit tvorbu a verzování projektových dokumentů. Snažší verzování a editace dokumentů (oddělený styl a obsah - nedochází k "rozbíjení" stylu např. každý nadpis jiný) než u rozšířených editorů jako např. _MS Word, OpenOffice_.
+Cílem je co nejvíce zjednodušit a zpřehlednit tvorbu a verzování projektových dokumentů. Snazší verzování a editace dokumentů (oddělený styl a obsah - nedochází k "rozbíjení" stylu např. každý nadpis jiný) než u rozšířených editorů jako např. _MS Word, OpenOffice_.
 
 ###1.2 Typografické konvence
 Veškeré názvy editorů apod. jsou psány _italikou_.
@@ -20,7 +20,7 @@ Vytvoření online editoru _mark2down_ pro tvorbu, spravování a verzování pr
 ##2. Obecný popis
 
 ###2.1 Kontext systému
-Editor bude sestaven z částí již existujícího editoru (primárně _Markdown Plus_, popř. _PageDown_) s našimi vylepšeními pro snadnější a přehlednější vytváření projektových dokumentů.
+V editoru budou použity též části již existujícího editoru (primárně _Markdown Plus_, popř. _PageDown_) plus naše vylepšení pro snadnější a přehlednější vytváření projektových dokumentů (anotace, komentáře, ...).
 
 ###2.2 Funkce produktu
 Vytváření a generování projektových dokumentací. 
@@ -88,30 +88,24 @@ Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu. Prior
 ###3.5 Vytváření a editace tabulek
 Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kterém bude grafická tabulka se zadanými hodnotami a po potvrzení se vygeneruje _Markdown_ kód odpovídající vytvořené tabulce. Funkce má nízkou prioritu.
 
-###3.6 Šablony
-Uživatel si může vytvářet šablony a ty následně vyplňovat. Funkce se střední prioritou.
+###3.6 Šablony, snippety
+Uživatel si může vytvářet šablony nebo snippety a ty následně vyplňovat. Funkce se střední prioritou. 
 
 ###3.7. Komentáře
-Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě zpětné lomítka **//**. Vysoká priorita.
+Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě lomítka **//**. Vysoká priorita.
 
 ###3.8 Sdílení dokumentu pomocí odkazu
 Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření odkazu bude moci uživatel vidět dokument bez nutnosti přihlášení, ale nebude možné jej editovat. Střední priorita.
-
-###3.9 Snippety
-
 
 ##4. Požadavky na vnější rozhraní
 
 ###4.1 Uživatelská rozhraní
 ![](https://github.com/word-killers/notes/blob/master/Schr%C3%A1nka02.jpg)
 
-###4.2 Hardwarová rozhraní
-Systém poběží na serveru na _Linuxu_ (_Lighttpd_ nebo _Apache_).
+###4.2 Softwarová rozhraní
+Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v _Pythonu_). Systém poběží na serveru na _Linuxu_ (_Lighttpd_ nebo _Apache_).
 
-###4.3 Softwarová rozhraní
-Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v _Pythonu_).
-
-###4.4 Komunikační rozhraní
+###4.3 Komunikační rozhraní
 Komunikace bude probíhat přes prohlížeč. Podporované prohlížeče: _Firefox, Chrome, Opera_. Nutnost podpory _JavaScriptu_ v prohlížeči. Pro komunikaci postačí HTTP 1.x protokol.
 
 ##5. Další parametrické (mimofunkční) požadavky
