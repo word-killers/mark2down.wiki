@@ -30,7 +30,7 @@ Vytváření a generování projektových dokumentací.
 * komentáře - možnost komentovat části dokumentu
 * tabulky - snadná správa tabulek pomocí plovoucího okna (uživatel nemusí tabulku vytvářet _Markdown_ značkami)
 * obrázky, grafy - vkládání
-* šablony dokumentů
+* šablony dokumentů, snippety
 * export - _HTML, PDF_
 * share link - odkaz na dokument jen pro čtení
 
@@ -80,7 +80,7 @@ Do systému bude možno se přihlásit účtem z _GitHubu_. Po přihlášení bu
 ####3.3.2 Funkční požadavky
 * přihlášení bude probíhat přes _OAuth_
 * po přihlášení bude možné vidět obsah repozitáře (střední priorita)
-* stejná přístupová práva k souborům jako na _GitHubu_ (nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci).
+* stejná přístupová práva k souborům jako na _GitHubu_ (nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci)
 
 ###3.4 Vkládání grafů
 Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu. Priorita této funkce je vysoká.
@@ -97,6 +97,9 @@ Možnost komentovat části dokumentu. Tato funkce se využije zejména když na
 ###3.8 Sdílení dokumentu pomocí odkazu
 Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření odkazu bude moci uživatel vidět dokument bez nutnosti přihlášení, ale nebude možné jej editovat. Střední priorita.
 
+###3.9 Snippety
+
+
 ##4. Požadavky na vnější rozhraní
 
 ###4.1 Uživatelská rozhraní
@@ -109,7 +112,7 @@ Systém poběží na serveru na _Linuxu_ (_Lighttpd_ nebo _Apache_).
 Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v _Pythonu_).
 
 ###4.4 Komunikační rozhraní
-Komunikace bude probíhat přes prohlížeč. Podporované prohlížeče: _ Firefox, Chrome, Opera_. Nutnost podpory _JavaScriptu_ v prohlížeči. Pro komunikaci postačí HTTP 1.x protokol.
+Komunikace bude probíhat přes prohlížeč. Podporované prohlížeče: _Firefox, Chrome, Opera_. Nutnost podpory _JavaScriptu_ v prohlížeči. Pro komunikaci postačí HTTP 1.x protokol.
 
 ##5. Další parametrické (mimofunkční) požadavky
 
