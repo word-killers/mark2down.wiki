@@ -1,3 +1,5 @@
+Verze 1.1
+
 ##1. Úvod
 
 ###1.1 Předmět specifikace
