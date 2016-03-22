@@ -88,10 +88,10 @@ Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu. Prior
 ###3.5 Vytváření a editace tabulek
 Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kterém bude grafická tabulka se zadanými hodnotami a po potvrzení se vygeneruje _Markdown_ kód odpovídající vytvořené tabulce. Funkce má nízkou prioritu.
 
-###3.6 Šablony, snippety
+###3.6 Vytváření a vyplňování šablon, snippetů
 Uživatel si může vytvářet šablony nebo snippety a ty následně vyplňovat. Funkce se střední prioritou. 
 
-###3.7. Komentáře
+###3.7. Komentáře - komentování dokumentu
 Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě lomítka **//**. Vysoká priorita.
 
 ###3.8 Sdílení dokumentu pomocí odkazu
@@ -106,7 +106,7 @@ Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření
 Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v _Pythonu_). Systém poběží na serveru na _Linuxu_ (_Lighttpd_ nebo _Apache_).
 
 ###4.3 Komunikační rozhraní
-Komunikace bude probíhat přes prohlížeč. Podporované prohlížeče: _Firefox, Chrome, Opera_. Nutnost podpory _JavaScriptu_ v prohlížeči. Pro komunikaci postačí HTTP 1.x protokol.
+Komunikace bude probíhat přes prohlížeč. Podporované prohlížeče: _Firefox, Chrome, Opera_ (poslední dostupná verze). Nutnost podpory _JavaScriptu_ v prohlížeči. Pro komunikaci postačí HTTP 1.x protokol.
 
 ##5. Další parametrické (mimofunkční) požadavky
 
