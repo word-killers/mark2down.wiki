@@ -106,7 +106,7 @@ Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření
 Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v _Pythonu_). Systém poběží na serveru na _Linuxu_ (_Lighttpd_ nebo _Apache_).
 
 ###4.3 Komunikační rozhraní
-Komunikace bude probíhat přes prohlížeč. Podporované prohlížeče: _Firefox, Chrome, Opera_ (poslední dostupná verze). Nutnost podpory _JavaScriptu_ v prohlížeči. Pro komunikaci postačí HTTP 1.x protokol.
+Komunikace bude probíhat přes prohlížeč. Podporované prohlížeče: _Firefox 45.0.1, Google Chrome 49.0.2623.75, Opera 36.0.2130.32_ (poslední dostupné verze k 22.3.2016). Nutnost podpory _JavaScriptu_ v prohlížeči. Pro komunikaci postačí HTTP 1.x protokol.
 
 ##5. Další parametrické (mimofunkční) požadavky
 
