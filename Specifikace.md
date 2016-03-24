@@ -72,13 +72,13 @@ Náhled bude možné skrýt a pro zařízení s malým rozlišením bude náhled
 ### 3.2 Export výsledného dokumentu [vysoká]
 Dokument bude možné exportovat do _HTML_ nebo do _PDF_.
 
-#### 3.2.2 Funkční požadavky
+#### 3.2.1 Funkční požadavky
 Při exportu bude možné vybrat jaké části dokumentu se budou tisknout. Toho dosáhneme za pomoci anotací - bude vytvořena nová značka **@[**.........**]**.
 
 ### 3.3 Přihlášení a možnost verzování [vysoká]
 Do systému bude možno se přihlásit účtem z _GitHubu_. Po přihlášení bude možné dokument verzovat.
 
-#### 3.3.2 Funkční požadavky
+#### 3.3.1 Funkční požadavky
 * přihlášení bude probíhat přes _OAuth_
 * po přihlášení bude možné vidět obsah repozitáře (střední priorita)
 * stejná přístupová práva k souborům jako na _GitHubu_ (nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci)
@@ -124,4 +124,4 @@ Autentizace uživatelů pomocí _OAuth - GitHub_. Bude možné přidělovat opr�
 ## 6. Ostatní požadavky
 
 ### 6.1 Automatická instalace závislostí
-Vytvoření instalačního balíčku, kdy po jeho spuštění se naistaluje nejenom náš program, ale i veškeré potřebné závislosti.
+Vytvoření pythonovského instalačního balíčku (např. pypy), po jehož stažení se naistaluje nejenom náš program, ale i veškeré potřebné závislosti.
