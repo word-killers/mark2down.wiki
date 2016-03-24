@@ -80,23 +80,26 @@ Do systému bude možno se přihlásit účtem z _GitHubu_. Po přihlášení bu
 
 #### 3.3.1 Funkční požadavky
 * přihlášení bude probíhat přes _OAuth_
-* po přihlášení bude možné vidět obsah repozitáře (střední priorita)
 * stejná přístupová práva k souborům jako na _GitHubu_ (nemá-li uživatel právo upravovat na _GitHubu_, nemá právo upravovat ani v naší aplikaci)
 
 ### 3.4 Vkládání grafů [vysoká]
 Za pomoci _Mermaid_ bude možné vytvářet a vkládat grafy do dokumentu.
 
-### 3.5 Vytváření a editace tabulek [nízká]
-Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kterém bude grafická tabulka se zadanými hodnotami a po potvrzení se vygeneruje _Markdown_ kód odpovídající vytvořené tabulce.
+### 3.5. Komentáře - komentování dokumentu [vysoká]
+Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě lomítka **//**.
 
 ### 3.6 Vytváření a vyplňování šablon, snippetů [střední]
 Uživatel si může vytvářet šablony nebo snippety a ty následně vyplňovat.
 
-### 3.7. Komentáře - komentování dokumentu [vysoká]
-Možnost komentovat části dokumentu. Tato funkce se využije zejména když na dokumentu pracuje více pracovníků. Bude vytvořena nová značka pro komentáře - dvě lomítka **//**.
+### 3.7 Zobrazení obsahu repozitáře [střední]
+Po přihlášení bude možné vidět obsah repozitáře - např. strom složek a souborů.
 
 ### 3.8 Sdílení dokumentu pomocí odkazu [střední]
 Autor dokumentu bude moci komukoliv zaslat odkaz s jeho náhledem. Po otevření odkazu bude moci uživatel vidět dokument bez nutnosti přihlášení, ale nebude možné jej editovat.
+
+### 3.9 Vytváření a editace tabulek [nízká]
+Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kterém bude grafická tabulka se zadanými hodnotami a po potvrzení se vygeneruje _Markdown_ kód odpovídající vytvořené tabulce.
+
 
 ## 4. Požadavky na vnější rozhraní
 
