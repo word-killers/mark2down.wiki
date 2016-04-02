@@ -26,7 +26,9 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 
 
 ### 2.3 Zvolená technologie, programovací jazyk, atd., důvody
-
+* _phyton_ - dostatečné množství dostupných (potřebných) knihoven
+* _html_ - pro realizaci webové aplikace
+* _javascript_ - nejpřijatelnější volba pro tvorbu interaktivních stránek
 
 ## 3. Typy informací zpracovávané systémem
 
@@ -35,5 +37,4 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 
 
 ## 5. Přiřazení tříd/modulů programátorům
-
 
