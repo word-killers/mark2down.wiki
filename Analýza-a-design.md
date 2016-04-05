@@ -8,10 +8,7 @@ Návrh systému slouží jako kostra pro implementaci a jako dokumentace pro jeh
 ### 1.1 Účel systému
 Systém bude umožňovat snazší verzování a editaci projektových dokumentů (oddělený styl a obsah - nedochází k "rozbíjení" stylu, např. každý nadpis je jiný) než u rozšířených editorů jako např. _MS Word_, _OpenOffice_.
 
-### 1.2 Slovníček definic, pojmů a zkratek
-
-
-### 1.3 Odkazy na další dokumenty
+### 1.2 Odkazy na další dokumenty
 * syntaxe _Markdown_: https://daringfireball.net/projects/markdown/syntax
 * _web.py_: http://webpy.org
 * _Mermaid_: http://knsv.github.io/mermaid/
