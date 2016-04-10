@@ -104,7 +104,7 @@ Pro vytváření a úpravu tabulek bude možné otevřít plovoucí okno, ve kte
 ## 4. Požadavky na vnější rozhraní
 
 ### 4.1 Uživatelská rozhraní
-![](https://github.com/word-killers/notes/blob/master/Schr%C3%A1nka02.jpg)
+[[Schránka02.jpg]]
 
 ### 4.2 Softwarová rozhraní
 Využití _Python, web.py, Markdown_ (knihovna pro Python), _GitHub_ (_OAuth_, v _Pythonu_).
