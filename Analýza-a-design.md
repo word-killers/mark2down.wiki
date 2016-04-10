@@ -17,10 +17,10 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 
 
 ### 2.1 Kontext systému
-![Obrázek _ Diagram případů užití](https://github.com/word-killers/notes/blob/master/diagrams/use-case.png)
+[[diagrams/use-case.png]]
 
 ### 2.2 Architektura systému, přehled podsystémů
-![Obrázek _ Třívrstvá architektura](https://github.com/word-killers/notes/blob/master/diagrams/architektura.png)
+[[diagrams/architektura.png]]
 
 ### 2.3 Zvolená technologie, programovací jazyk, atd., důvody
 * _phyton_ - dostatečné množství dostupných (potřebných) knihoven
@@ -31,10 +31,9 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 [Export výsledného dokumentu](https://github.com/word-killers/mark2down/wiki/Specifikace) je popsán v dokumentu Specifikace.
 
 ## 4. Návrh systému
-![Obrázek _ Diagram datových toků](https://github.com/word-killers/notes/blob/master/diagrams/DFD.png)
+[[diagrams/DFD.png]]
 
-![Obrázek _ Diagram nasazení](https://github.com/word-killers/notes/blob/master/diagrams/nasazeni.png)
+[[diagrams/nasazeni.png]]
 
-![Obrázek _ Autentizace](https://github.com/word-killers/notes/blob/master/diagrams/autentizace.png)
-
+[[diagrams/autentizace.png]]
 ## 5. Přiřazení modulů programátorům
