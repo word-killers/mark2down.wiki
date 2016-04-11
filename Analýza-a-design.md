@@ -20,7 +20,7 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 ### 2.1 Kontext systému
 <table class="image">
 <caption align="bottom">Obrazek 1 Diagram případů užití</caption>
-<tr><td><img src="../diagrams/use-case.png" alt="use-case"/></td></tr>
+<tr><td><img src="/diagrams/use-case.png" alt="use-case"/></td></tr>
 </table>
 
 ### 2.2 Architektura systému, přehled podsystémů
