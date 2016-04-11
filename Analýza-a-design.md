@@ -26,7 +26,7 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 ### 2.2 Architektura systému, přehled podsystémů
 <table class="image">
 <caption align="bottom">Obrazek 2 Třívrstvá architektura</caption>
-<tr><td><img src="../diagrams/architektura.png" alt="architektura"/></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/architektura.png" alt="architektura"/></td></tr>
 </table>
 
 ### 2.3 Zvolená technologie, programovací jazyk, atd., důvody
