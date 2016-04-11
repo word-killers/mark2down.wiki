@@ -18,16 +18,16 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 
 
 ### 2.1 Kontext systému
-<figure>
-  <img src="/diagrams/use-case.png" alt="use-case">
-  <figcaption>Obrazek 1 Diagram případů užití</figcaption>
-</figure>
+<table class="image">
+<caption align="bottom">Obrazek 1 Diagram případů užití</caption>
+<tr><td><img src="../diagrams/use-case.png" alt="use-case"/></td></tr>
+</table>
 
 ### 2.2 Architektura systému, přehled podsystémů
-<figure>
-  <img src="../diagrams/architektura.png" alt="architektura">
-  <figcaption>Obrazek 2 Třívrstvá architektura</figcaption>
-</figure>
+<table class="image">
+<caption align="bottom">Obrazek 2 Třívrstvá architektura</caption>
+<tr><td><img src="../diagrams/architektura.png" alt="architektura"/></td></tr>
+</table>
 
 ### 2.3 Zvolená technologie, programovací jazyk, atd., důvody
 * _phyton_ - dostatečné množství dostupných (potřebných) knihoven
@@ -38,19 +38,19 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 [Export výsledného dokumentu](https://github.com/word-killers/mark2down/wiki/Specifikace#32-export-v%C3%BDsledn%C3%A9ho-dokumentu-vysok%C3%A1) je popsán v dokumentu Specifikace.
 
 ## 4. Návrh systému
-<figure>
-  <img src="../diagrams/DFD.png" alt="DFD">
-  <figcaption>Obrazek 3 Diagram datových toků</figcaption>
-</figure>
+<table class="image">
+<caption align="bottom">Obrazek 3 Diagram datových toků</caption>
+<tr><td><img src="../diagrams/DFD.png" alt="DFD"/></td></tr>
+</table>
 
-<figure>
-  <img src="../diagrams/nasazeni.png" alt="nasazení">
-  <figcaption>Obrazek 4 Diagram nasazení</figcaption>
-</figure>
+<table class="image">
+<caption align="bottom">Obrazek 4 Diagram nasazení</caption>
+<tr><td><img src="../diagrams/nasazeni.png" alt="nasazení"/></td></tr>
+</table>
 
-<figure>
-  <img src="../diagrams/autentizace.png" alt="autentizace">
-  <figcaption>Obrazek 5 Autentizace uživatele</figcaption>
-</figure>
+<table class="image">
+<caption align="bottom">Obrazek 5 Autentizace uživatele</caption>
+<tr><td><img src="../diagrams/autentizace.png" alt="autentizace"/></td></tr>
+</table>
 
 ## 5. Přiřazení modulů programátorům
