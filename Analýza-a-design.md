@@ -20,7 +20,7 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 ### 2.1 Kontext systému
 <table class="image">
 <caption align="bottom">Obrazek 1 Diagram případů užití</caption>
-<tr><td><img src="/diagrams/use-case.png" alt="use-case"/></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/use-case.png" alt="use-case"/></td></tr>
 </table>
 
 ### 2.2 Architektura systému, přehled podsystémů
@@ -40,17 +40,17 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 ## 4. Návrh systému
 <table class="image">
 <caption align="bottom">Obrazek 3 Diagram datových toků</caption>
-<tr><td><img src="../diagrams/DFD.png" alt="DFD"/></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/DFD.png" alt="DFD"/></td></tr>
 </table>
 
 <table class="image">
 <caption align="bottom">Obrazek 4 Diagram nasazení</caption>
-<tr><td><img src="../diagrams/nasazeni.png" alt="nasazení"/></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/nasazeni.png" alt="nasazení"/></td></tr>
 </table>
 
 <table class="image">
 <caption align="bottom">Obrazek 5 Autentizace uživatele</caption>
-<tr><td><img src="../diagrams/autentizace.png" alt="autentizace"/></td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/autentizace.png" alt="autentizace"/></td></tr>
 </table>
 
 ## 5. Přiřazení modulů programátorům
