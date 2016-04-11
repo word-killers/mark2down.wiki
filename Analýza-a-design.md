@@ -9,6 +9,7 @@ Návrh systému slouží jako kostra pro implementaci a jako dokumentace pro jeh
 Systém bude umožňovat snazší verzování a editaci projektových dokumentů (oddělený styl a obsah - nedochází k "rozbíjení" stylu, např. každý nadpis je jiný) než u rozšířených editorů jako např. _MS Word_, _OpenOffice_.
 
 ### 1.2 Odkazy na další dokumenty
+* specifikace požadavků - https://github.com/word-killers/mark2down/wiki/Specifikace
 * syntaxe _Markdown_: https://daringfireball.net/projects/markdown/syntax
 * _web.py_: http://webpy.org
 * _Mermaid_: http://knsv.github.io/mermaid/
@@ -17,10 +18,16 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 
 
 ### 2.1 Kontext systému
-[[diagrams/use-case.png]]
+<figure>
+  <img src="../diagrams/use-case.png" alt="use-case">
+  <figcaption>Obrazek 1 Diagram případů užití</figcaption>
+</figure>
 
 ### 2.2 Architektura systému, přehled podsystémů
-[[diagrams/architektura.png]]
+<figure>
+  <img src="../diagrams/architektura.png" alt="architektura">
+  <figcaption>Obrazek 2 Třívrstvá architektura</figcaption>
+</figure>
 
 ### 2.3 Zvolená technologie, programovací jazyk, atd., důvody
 * _phyton_ - dostatečné množství dostupných (potřebných) knihoven
@@ -28,12 +35,22 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 * _javascript_ - nejpřijatelnější volba pro tvorbu interaktivních stránek
 
 ## 3. Typy informací zpracovávané systémem
-[Export výsledného dokumentu](https://github.com/word-killers/mark2down/wiki/Specifikace) je popsán v dokumentu Specifikace.
+[Export výsledného dokumentu](https://github.com/word-killers/mark2down/wiki/Specifikace#32-export-v%C3%BDsledn%C3%A9ho-dokumentu-vysok%C3%A1) je popsán v dokumentu Specifikace.
 
 ## 4. Návrh systému
-[[diagrams/DFD.png]]
+<figure>
+  <img src="../diagrams/DFD.png" alt="DFD">
+  <figcaption>Obrazek 3 Diagram datových toků</figcaption>
+</figure>
 
-[[diagrams/nasazeni.png]]
+<figure>
+  <img src="../diagrams/nasazeni.png" alt="nasazení">
+  <figcaption>Obrazek 4 Diagram nasazení</figcaption>
+</figure>
 
-[[diagrams/autentizace.png]]
+<figure>
+  <img src="../diagrams/autentizace.png" alt="autentizace">
+  <figcaption>Obrazek 5 Autentizace uživatele</figcaption>
+</figure>
+
 ## 5. Přiřazení modulů programátorům
