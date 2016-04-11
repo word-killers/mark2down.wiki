@@ -19,7 +19,7 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 
 ### 2.1 Kontext systému
 <figure>
-  <img src="../diagrams/use-case.png" alt="use-case">
+  <img src="/diagrams/use-case.png" alt="use-case">
   <figcaption>Obrazek 1 Diagram případů užití</figcaption>
 </figure>
 
