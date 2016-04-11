@@ -1,7 +1,7 @@
 # Welcome to the mark2down wiki!
 
 
-<table class="image" style="width: 100%">
+<table class="image"">
 <caption align="bottom">Obrazek</caption>
-<tr><td><img src="https://www.fav.zcu.cz/fakulta/ke-stazeni/logo-fav-jvs/FAV_logo_jvs.jpg" alt="popis obrazku"/></td></tr>
+<tr><td><img style="width: 100% src="https://www.fav.zcu.cz/fakulta/ke-stazeni/logo-fav-jvs/FAV_logo_jvs.jpg" alt="popis obrazku"/></td></tr>
 </table>
