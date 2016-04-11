@@ -59,3 +59,6 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 </table>
 
 ## 5. Přiřazení modulů programátorům
+* extensions - Tomáš Šimandl
+* server - Jan Samek, Jiřina Chocholková
+* authentication - Jan Samek
