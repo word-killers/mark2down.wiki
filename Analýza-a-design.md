@@ -44,13 +44,13 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 </table>
 
 <table class="image">
-<caption align="bottom">Obrazek 4 Diagram nasazení</caption>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/nasazeni.png" alt="nasazení"/></td></tr>
+<caption align="bottom">Obrazek 4 Diagram modulů</caption>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/moduly.png" alt="moduly"/></td></tr>
 </table>
 
 <table class="image">
-<caption align="bottom">Obrazek 5 Diagram modulů</caption>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/moduly.png" alt="moduly"/></td></tr>
+<caption align="bottom">Obrazek 5 Diagram nasazení</caption>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/nasazeni.png" alt="nasazení"/></td></tr>
 </table>
 
 <table class="image">
