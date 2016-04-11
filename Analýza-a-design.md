@@ -19,13 +19,13 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 
 ### 2.1 Kontext systému
 <table class="image">
-<caption align="bottom">Obrazek 1 Diagram případů užití</caption>
+<caption align="bottom">Obrázek 1 Diagram případů užití</caption>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/use-case.png" alt="use-case"/></td></tr>
 </table>
 
 ### 2.2 Architektura systému, přehled podsystémů
 <table class="image">
-<caption align="bottom">Obrazek 2 Třívrstvá architektura</caption>
+<caption align="bottom">Obrázek 2 Třívrstvá architektura</caption>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/architektura.png" alt="architektura"/></td></tr>
 </table>
 
@@ -39,22 +39,22 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 
 ## 4. Návrh systému
 <table class="image">
-<caption align="bottom">Obrazek 3 Diagram datových toků</caption>
+<caption align="bottom">Obrázek 3 Diagram datových toků</caption>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/DFD.png" alt="DFD"/></td></tr>
 </table>
 
 <table class="image">
-<caption align="bottom">Obrazek 4 Diagram modulů</caption>
+<caption align="bottom">Obrázek 4 Diagram modulů</caption>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/moduly.png" alt="moduly"/></td></tr>
 </table>
 
 <table class="image">
-<caption align="bottom">Obrazek 5 Diagram nasazení</caption>
+<caption align="bottom">Obrázek 5 Diagram nasazení</caption>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/nasazeni.png" alt="nasazení"/></td></tr>
 </table>
 
 <table class="image">
-<caption align="bottom">Obrazek 6 Autentizace uživatele</caption>
+<caption align="bottom">Obrázek 6 Znázovnění komunikace mezi Editorem a GitHubem pro přihlášení uživatele</caption>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/autentizace.png" alt="autentizace"/></td></tr>
 </table>
 
