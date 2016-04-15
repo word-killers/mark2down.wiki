@@ -1,4 +1,4 @@
-Verze 1.0
+Verze 1.1
 
 ## 1. Úvod
 Tento dokument má popisovat návrh softwarového systému. Nejprve bude popsán kontext systému a celková architektura systému. Poté následuje návrh systému. Poslední oddíl dokumentu obsahuje přidělení jednotlivých částí (tříd nebo modulů) programátorům.
@@ -33,6 +33,7 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 * _phyton_ - dostatečné množství dostupných (potřebných) knihoven
 * _html_ - pro realizaci webové aplikace
 * _javascript_ - nejpřijatelnější volba pro tvorbu interaktivních stránek
+* _Markdown_ - značkovací jazyk, ve kterém je dokument psán
 
 ## 3. Typy informací zpracovávané systémem
 [Export výsledného dokumentu](https://github.com/word-killers/mark2down/wiki/Specifikace#32-export-v%C3%BDsledn%C3%A9ho-dokumentu-vysok%C3%A1) je popsán v dokumentu Specifikace.
