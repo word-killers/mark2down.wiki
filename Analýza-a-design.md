@@ -11,8 +11,8 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 ### 1.2 Odkazy na další dokumenty
 * specifikace požadavků - https://github.com/word-killers/mark2down/wiki/Specifikace
 * syntaxe _Markdown_: https://daringfireball.net/projects/markdown/syntax
-* _web.py_: http://webpy.org
-* _Mermaid_: http://knsv.github.io/mermaid/
+* _web.py_: http://webpy.org - 
+* _Mermaid_: http://knsv.github.io/mermaid/ - vkládání grafů pomocí knihovny Mermaid
 
 ## Kontext a architektura systému
 
@@ -30,10 +30,11 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 </table>
 
 ### 2.3 Zvolená technologie, programovací jazyk, atd., důvody
-* _phyton_ - dostatečné množství dostupných (potřebných) knihoven
+* _phyton_ - dostatečné množství dostupných (potřebných) knihoven pro
 * _html_ - pro realizaci webové aplikace
 * _javascript_ - nejpřijatelnější volba pro tvorbu interaktivních stránek
 * _Markdown_ - značkovací jazyk, ve kterém je dokument psán
+* _GitHub_ - repozitář -> dokument
 
 ## 3. Typy informací zpracovávané systémem
 [Export výsledného dokumentu](https://github.com/word-killers/mark2down/wiki/Specifikace#32-export-v%C3%BDsledn%C3%A9ho-dokumentu-vysok%C3%A1) je popsán v dokumentu Specifikace.
