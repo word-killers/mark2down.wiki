@@ -29,8 +29,8 @@ Systém bude umožňovat snazší verzování a editaci projektových dokumentů
 <tr><td><img src="https://raw.githubusercontent.com/wiki/word-killers/mark2down/diagrams/architektura.png" alt="architektura"/></td></tr>
 </table>
 
-### 2.3 Zvolená technologie, programovací jazyk, atd., důvody
-* _phyton_ - dostatečné množství dostupných (potřebných) knihoven pro _markdown_, existuje sice referenční implementace v _Perlu_, ale _python_ je mnohem přehlednější a rozšířenější než _Perl_ a existuje dokonce více knihoven pro _markdown_ v _pythonu_, existují i hotové rozšíření a _python_ samotný je snadný, citelný a zaměřený na rychlý vývoj
+### 2.3 Zvolené technologie, programovací jazyky a důvody použití
+* _python_ - dostatečné množství dostupných (potřebných) knihoven pro _markdown_, existuje sice referenční implementace v _Perlu_, ale _python_ je mnohem přehlednější a rozšířenější než _Perl_ a existuje dokonce více knihoven pro _markdown_ v _pythonu_, existují i hotové rozšíření a _python_ samotný je snadný, citelný a zaměřený na rychlý vývoj
 * _html_ - pro realizaci webové aplikace
 * _javascript_ - nejpřijatelnější volba pro tvorbu interaktivních stránek
 * _Markdown_ - značkovací jazyk, ve kterém je dokument psán
