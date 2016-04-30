@@ -1,9 +1,11 @@
 ## Základní popis editoru
-Editor je rozdělen na několik částí. Na levé straně obrazovky je část pro samotné psaní dokumentu v jazyce _Markdown_. Na pravé straně je k dispozici živý náhled dokumentu. Velikost těchto částí se dá libovolně měnit. V horní části editoru je lišta s tlačítky.
+Editor je rozdělen na několik částí. Na levé straně je informační panel obsahující seznam komentářů, obsah dokumentu a seznam souborů v repozitáři. Uprostřed obrazovky je část pro samotné psaní dokumentu v jazyce _Markdown_. Na pravé straně je k dispozici živý náhled dokumentu. Velikost těchto částí se dá libovolně měnit. V horní části editoru je lišta s tlačítky.
 
 ## Syntaxe
-* klasická _Markdown_ syntaxe: 
-* _Mermaid_: 
+Syntaxe pro vytváření dokumentů v jazyce _Markdown_ je klasická pouze s drobnými úpravami a rozšířeními, které jsou popsané níže.
+* _Markdown_ syntaxe: https://daringfireball.net/projects/markdown/syntax
+* rozdíly v syntaxi: https://pythonhosted.org/Markdown/#differences
+* _Mermaid_ sytaxe: https://knsv.github.io/mermaid/#flowcharts-basic-syntax
 
 ### Písmo
 * tučné `++ text ++`
@@ -12,20 +14,17 @@ Editor je rozdělen na několik částí. Na levé straně obrazovky je část p
 * přeškrtnuté `-- text --`
 * strojopis ```` ``` text ``` ````
 
-### Zarovnat
-* doleva `{{ \n text`
-* na střed `}{ \n text`
-* do bloku `{} \n text`
-* doprava `}} \n text`
-
-### Seznam
-* číslovaný `1. text`
-* odrážkový `- text`
+### Zarovnání
+Před i za každým znakem zarovnání musí být prázdný řádek.
+* doleva `{{`
+* na střed `}{`
+* do bloku `{}`
+* doprava `}}`
 
 ### Vkládání
-* komentář `//text` - je vidět v preview, při extportu vidět není (nevytiskne se)
-* anotace `@[text]` - následuje za nadpisem, podle anotací lze vybrat části, které chceme exportovat
+* komentář `//text` - je vidět v živém náhledu, při exportu vidět není (nevytiskne se)
+* anotace `@[text]` - podle anotací lze vybrat části, které chceme exportovat nebo tisknout
 * tabulka - kliknutím na příslušné tlačítko se otevře plovoucí okno pro tvorbu a vyplnění tabulky
-* include `{!  !}`
+* include `{!  !}` - slouží pro vkládání  jiných dokumentů. V živém náhledu nejsou dokumenty vkládány.
 * obrázek `![alt text](image path "Tooltip text")`
-* graf - ```` ```graph \n\n``` ```` + tlačítko `Render Mermaid` musí být zelené (zapnuté)
+* Mermaid graf ``` ```graph \n \n ``` ``` Pro vykreslování grafů musí být tlačítko Render Mermaid zelené
