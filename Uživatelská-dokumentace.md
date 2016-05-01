@@ -28,3 +28,4 @@ Před i za každým znakem zarovnání musí být prázdný řádek.
 * include `{!  !}` - slouží pro vkládání  jiných dokumentů. V živém náhledu nejsou dokumenty vkládány.
 * obrázek `![alt text](image path "Tooltip text")`
 * Mermaid graf ``` ```graph \n \n ``` ``` Pro vykreslování grafů musí být tlačítko Render Mermaid zelené
+* Obsah dokumentu `[TOC]` Zobrazí obsah dokumentu
