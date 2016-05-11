@@ -29,3 +29,12 @@ Před i za každým znakem zarovnání musí být prázdný řádek.
 * obrázek `![alt text](image path "Tooltip text")`
 * Mermaid graf ``` ```graph \n \n ``` ``` Pro vykreslování grafů musí být tlačítko Render Mermaid zelené
 * Obsah dokumentu `[TOC]` Zobrazí obsah dokumentu
+
+## Verzování
+Pro verzování dokumentů je potřeba se přihlásit. Přihlašování probíhá přes GitHub. Po přihlášení je potřeba zadat jméno týmu nebo uživatele, který vlastní repozitáře. Jméno se zadává v dialogu, ketrý se zobrazí tlačítkem "Set user". Po zadání jména se zobrazí repozitáře zadaného uživatele. Vybraný repozitář se nahraje do editoru.
+
+### Commit a push
+Commit a push se provede tlačítkem "Commit". Aktuálně otevřený soubor je nahrán na GitHub. Výsledek operace je zobrazen v dialogu.
+
+### Reset
+Tlačítkem "Reset" se pracovní verze v aplikaci přemaže poslední úspěšně nahranou verzí na GitHubu.
