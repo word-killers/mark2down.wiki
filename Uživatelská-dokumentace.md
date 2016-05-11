@@ -26,7 +26,7 @@ Před i za každým znakem zarovnání musí být prázdný řádek.
 * anotace `@[text]` - podle anotací lze vybrat části, které chceme exportovat nebo tisknout
 * tabulka - kliknutím na příslušné tlačítko se otevře plovoucí okno pro tvorbu a vyplnění tabulky
 * include `{!  !}` - slouží pro vkládání  jiných dokumentů. V živém náhledu nejsou dokumenty vkládány.
-* obrázek `![alt text](image path "Tooltip text")`
+* obrázek `![alt text](image url path "Tooltip text")`
 * Mermaid graf ``` ```graph \n \n ``` ``` Pro vykreslování grafů musí být tlačítko Render Mermaid zelené
 * Obsah dokumentu `[TOC]` Zobrazí obsah dokumentu
 
