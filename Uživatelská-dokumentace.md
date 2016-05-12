@@ -1,5 +1,5 @@
 ## Základní popis editoru
-Editor je rozdělen na několik částí. Na levé straně je informační panel obsahující seznam komentářů, obsah dokumentu a seznam souborů v repozitáři. Uprostřed obrazovky je část pro samotné psaní dokumentu v jazyce _Markdown_. Na pravé straně je k dispozici živý náhled dokumentu. Velikost těchto částí se dá libovolně měnit. V horní části editoru je lišta s tlačítky.
+Editor je rozdělen na několik částí. Na levé straně je informační panel obsahující seznam komentářů, obsah dokumentu a seznam souborů v repositáři. Uprostřed obrazovky je část pro samotné psaní dokumentu v jazyce _Markdown_. Na pravé straně je k dispozici živý náhled dokumentu. Velikost těchto částí se dá libovolně měnit. V horní části editoru je lišta s tlačítky.
 
 ## Syntaxe
 Syntaxe pro vytváření dokumentů v jazyce _Markdown_ je klasická pouze s drobnými úpravami a rozšířeními, které jsou popsané níže.
@@ -31,7 +31,7 @@ Před i za každým znakem zarovnání musí být prázdný řádek.
 * Obsah dokumentu `[TOC]` Zobrazí obsah dokumentu
 
 ## Verzování
-Pro verzování dokumentů je potřeba se přihlásit. Přihlašování probíhá přes GitHub. Po přihlášení je potřeba zadat jméno týmu nebo uživatele, který vlastní repozitáře. Jméno se zadává v dialogu, ketrý se zobrazí tlačítkem "Set user". Po zadání jména se zobrazí repozitáře zadaného uživatele. Vybraný repozitář se nahraje do editoru.
+Pro verzování dokumentů je potřeba se přihlásit. Přihlašování probíhá přes GitHub. Po přihlášení je potřeba zadat jméno týmu nebo uživatele, který vlastní repositáře. Jméno se zadává v dialogu, který se zobrazí tlačítkem "Set user". Po zadání jména se zobrazí repositáře zadaného uživatele. Vybraný repositář se nahraje do editoru.
 
 ### Commit a push
 Commit a push se provede tlačítkem "Commit". Aktuálně otevřený soubor je nahrán na GitHub. Výsledek operace je zobrazen v dialogu.
