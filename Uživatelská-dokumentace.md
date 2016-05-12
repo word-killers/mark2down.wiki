@@ -27,7 +27,7 @@ Před i za každým znakem zarovnání musí být prázdný řádek.
 * tabulka - kliknutím na příslušné tlačítko se otevře plovoucí okno pro tvorbu a vyplnění tabulky
 * include `{!  !}` - slouží pro vkládání  jiných dokumentů. V živém náhledu nejsou dokumenty vkládány.
 * obrázek `![alt text](image url path "Tooltip text")`
-* Mermaid graf ``` ```graph \n \n ``` ``` Pro vykreslování grafů musí být tlačítko Render Mermaid zelené
+* Mermaid graf ```` ```graph \n \n``` ```` Pro vykreslování grafů musí být tlačítko Render Mermaid zelené
 * Obsah dokumentu `[TOC]` Zobrazí obsah dokumentu
 
 ## Verzování
